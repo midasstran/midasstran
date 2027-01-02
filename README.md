@@ -2,12 +2,11 @@
 
 # Hi there, I'm Minh Trung Tran 👋 (`midasstran`)
 
-**Computer Science Student @ Industrial University of Ho Chi Minh City (IUH)**  
-Aspiring **Full-stack AI Engineer** • Ho Chi Minh City, Vietnam
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=midasstran&label=Profile%20views&color=3b82f6&style=flat-square" alt="Profile views" />
 </p>
+
+I'm a Computer Science student at the Industrial University of Ho Chi Minh City (IUH). I am dedicated to mastering the core fundamentals of software engineering to pursue my career as a **Full-stack AI Engineer**.
 
 </div>
 
@@ -25,26 +24,6 @@ Aspiring **Full-stack AI Engineer** • Ho Chi Minh City, Vietnam
 
 ---
 
-### 🛠️ Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,fastapi,postgres,git,github,postman,vscode,windows&perline=7&theme=dark" alt="Tech Stack Icons" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
-</div>
-
----
-
 ### 📊 Activity
 
 <div align="center">
@@ -54,10 +33,23 @@ Aspiring **Full-stack AI Engineer** • Ho Chi Minh City, Vietnam
 
 ---
 
+### 💻 Tech Stack & Skills
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Core Languages** | ![C](https://img.shields.io/badge/C-%2300599C?style=for-the-badge&logo=c&logoColor=white) &nbsp; ![Python](https://img.shields.io/badge/PYTHON-%233776AB?style=for-the-badge&logo=python&logoColor=white) &nbsp; ![Java](https://img.shields.io/badge/JAVA-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) &nbsp; ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) &nbsp; ![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-%2300B4D8?style=for-the-badge&logo=postman&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) &nbsp; ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) &nbsp; ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) &nbsp; ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) |
+| **AI & Data Science** | ![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) &nbsp; ![NumPy](https://img.shields.io/badge/NUMPY-%23013243?style=for-the-badge&logo=numpy&logoColor=white) &nbsp; ![Pandas](https://img.shields.io/badge/PANDAS-%23150458?style=for-the-badge&logo=pandas&logoColor=white) &nbsp; ![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-%2311557C?style=for-the-badge&logo=python&logoColor=white) &nbsp; ![SciPy](https://img.shields.io/badge/SCIPY-%238CAAE6?style=for-the-badge&logo=scipy&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/GIT-%23F05032?style=for-the-badge&logo=git&logoColor=white) &nbsp; ![Postman](https://img.shields.io/badge/POSTMAN-%23FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+
+---
+
 ### 📬 How to reach me
 
-<div align="center">
+<p align="left">
   <a href="mailto:tt06112007@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://linkedin.com/in/minh-trung-trần-96032b38a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/midasstran"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>
+</p>

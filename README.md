@@ -28,7 +28,7 @@ Aspiring **Full-stack AI Engineer** • Ho Chi Minh City, Vietnam
 ### 🛠️ Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,html,css,js,fastapi,postgres,git,github,postman,vscode,windows&perline=7&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,fastapi,postgres,git,github,postman,vscode,windows&perline=7&theme=dark" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -48,8 +48,8 @@ Aspiring **Full-stack AI Engineer** • Ho Chi Minh City, Vietnam
 ### 📊 Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=midasstran&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=3b82f6&border_color=1f2937&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=midasstran&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=1f2937&border=1f2937" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=midasstran&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=3b82f6&border_color=1f2937&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=midasstran&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=1f2937&border=1f2937" alt="GitHub Streak" />
 </div>
 
 ---
